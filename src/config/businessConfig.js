@@ -5,6 +5,9 @@
 // No necesitas modificar el resto del código
 
 export const businessConfig = {
+  // Tema visual: "barberia", "belleza", "salud" o "profesional"
+  theme: "belleza",
+  
   // Información básica del negocio
   name: "Barbería El Caballero",
   description: "Cortes de cabello y afeitado tradicional con estilo y calidad",

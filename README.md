@@ -1,180 +1,120 @@
-# 📅 Sistema de Reservas con WhatsApp
+# Summit Air & Heating - HVAC Marketing Website
 
-Aplicación web de reservas para pequeños negocios (ej: barberías, salones, etc.) que permite a los clientes agendar citas y confirmarlas directamente por WhatsApp.
+A high-converting, professional marketing website for a fictional HVAC company in Austin, Texas. Built as a portfolio demo to showcase premium web design for local service businesses.
 
-## ✨ Características
+## ✨ Features
 
-- **Sin backend ni base de datos**: Toda la lógica vive en el frontend
-- **Confirmación por WhatsApp**: Genera automáticamente un enlace con mensaje pre-llenado
-- **Configuración fácil**: Personaliza el negocio editando un solo archivo
-- **Mobile-first**: Diseño optimizado para dispositivos móviles
-- **Accesible**: Foco de teclado visible y respeta `prefers-reduced-motion`
-- **Estilo profesional**: Tema elegante con tonos oscuros y acentos dorados
+- **Sticky Header**: Always-visible navigation with prominent call-to-action button
+- **Hero Section**: Strong headline focused on customer problems with dual CTAs
+- **Trust Signals**: Licensed & insured, Google reviews, same-day service, experience badges
+- **Services Grid**: 6 service cards with icons and descriptions
+- **Why Choose Us**: 4 key benefits with visual icons
+- **Testimonials**: 3 realistic customer reviews with ratings
+- **Service Area**: List of Austin-area neighborhoods served
+- **Contact Form**: Quote request form with success state (no backend required)
+- **Mobile-First**: Fully responsive design optimized for mobile traffic
+- **Professional Design**: Deep blue + orange color palette, clean typography
 
-## 🚀 Instalación y Ejecución Local
+## 🚀 Installation & Local Development
 
-### Prerrequisitos
+### Prerequisites
 
-- Node.js (versión 16 o superior)
-- npm o yarn
+- Node.js (version 16 or higher)
+- npm or yarn
 
-### Pasos
+### Steps
 
-1. **Instalar dependencias**
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. **Configurar el negocio**
-   
-   Edita el archivo `src/config/businessConfig.js` y personaliza:
-   - Nombre del negocio
-   - Descripción y ubicación
-   - Número de WhatsApp (formato: 57XXXXXXXXXX)
-   - Horario de atención
-   - Lista de servicios (nombre, duración, precio)
-
-3. **Iniciar el servidor de desarrollo**
+2. **Start the development server**
    ```bash
    npm run dev
    ```
 
-4. **Abrir en el navegador**
+3. **Open in browser**
    
-   Visita `http://localhost:5173` (o la URL que te indique Vite)
+   Visit `http://localhost:5173` (or the URL Vite indicates)
 
-## 🌐 Despliegue en Vercel
+## 🌐 Deployment to Vercel
 
-### Opción 1: Desde el panel de Vercel (recomendado)
+### Option 1: From Vercel Dashboard (recommended)
 
-1. Ve a [vercel.com](https://vercel.com) e inicia sesión
-2. Crea un nuevo proyecto
-3. Importa tu repositorio de GitHub (o sube los archivos manualmente)
-4. Vercel detectará automáticamente que es un proyecto Vite
-5. Haz clic en "Deploy"
+1. Go to [vercel.com](https://vercel.com) and sign in
+2. Create a new project
+3. Import your GitHub repository (or upload files manually)
+4. Vercel will automatically detect it's a Vite project
+5. Click "Deploy"
 
-### Opción 2: Usando Vercel CLI
+### Option 2: Using Vercel CLI
 
-1. Instala Vercel CLI (si no lo tienes):
+1. Install Vercel CLI (if you don't have it):
    ```bash
    npm install -g vercel
    ```
 
-2. Ejecuta en la carpeta del proyecto:
+2. Run in the project folder:
    ```bash
    vercel
    ```
 
-3. Sigue las instrucciones en pantalla
+3. Follow the on-screen instructions
 
-### Opción 3: Desde GitHub
+## 🎨 Design System
 
-1. Sube tu código a un repositorio de GitHub
-2. Ve a tu dashboard de Vercel
-3. Haz clic en "Add New Project"
-4. Importa el repositorio
-5. Configura las opciones (Vercel detectará Vite automáticamente)
-6. Haz clic en "Deploy"
+### Color Palette
 
-## 📝 Configuración del Negocio
+- **Primary Blue**: Deep professional blue (#102a43 to #0a1929)
+- **Accent Orange**: Warm, attention-grabbing orange (#f97316 to #c2410c)
+- **Neutral Grays**: For backgrounds and text hierarchy
 
-El archivo `src/config/businessConfig.js` contiene toda la configuración:
+### Typography
 
-```javascript
-export const businessConfig = {
-  name: "Barbería El Caballero",
-  description: "Cortes de cabello y afeitado tradicional",
-  location: "Calle 123 #45-67, Bogotá, Colombia",
-  whatsappNumber: "573001112233", // CAMBIAR ESTE NÚMERO
-  businessHours: {
-    start: 9,  // 9:00 AM
-    end: 19,   // 7:00 PM
-  },
-  slotDuration: 45, // minutos por cita
-  services: [
-    {
-      id: 1,
-      name: "Corte Clásico",
-      duration: 30,
-      price: 25000,
-    },
-    // ... más servicios
-  ],
-};
-```
+- **Headings**: Montserrat (bold, professional)
+- **Body**: Inter (clean, readable)
 
-## 🎨 Personalización
+## 📱 Responsive Design
 
-### Colores
+The site is built mobile-first with breakpoints at:
+- `sm`: 640px
+- `md`: 768px
+- `lg`: 1024px
+- `xl`: 1280px
 
-Edita `tailwind.config.js` para cambiar la paleta de colores:
+## 🔧 Technologies
 
-```javascript
-theme: {
-  extend: {
-    colors: {
-      primary: {
-        // Tonos principales
-      },
-      accent: {
-        // Color de acento (actualmente dorado)
-      },
-    },
-  },
-}
-```
+- **React 18** - UI Framework
+- **Vite** - Build tool and dev server
+- **Tailwind CSS** - Utility-first styling
+- **Google Fonts** - Typography (Montserrat & Inter)
 
-### Fuentes
+## ♿ Accessibility
 
-Las fuentes se cargan desde Google Fonts en `index.html`. Actualmente usa:
-- **Playfair Display** para títulos (elegante, serif)
-- **Inter** para cuerpo de texto (limpia, sans-serif)
+- Visible keyboard focus on all interactive elements
+- Proper ARIA attributes
+- Respects `prefers-reduced-motion`
+- Semantic HTML5 elements
+- Adequate color contrast
 
-## 📱 Flujo del Usuario
-
-1. El cliente ve la información del negocio
-2. **Paso 1**: Elige un servicio de la lista
-3. **Paso 2**: Selecciona una fecha (próximos 7 días)
-4. **Paso 3**: Elige una hora disponible
-5. **Paso 4**: Ingresa su nombre
-6. **Resumen**: Ve en tiempo real lo seleccionado
-7. **Confirmación**: Al hacer clic, abre WhatsApp con mensaje pre-llenado
-
-## 🔧 Tecnologías
-
-- **React 18** - Framework UI
-- **Vite** - Build tool y servidor de desarrollo
-- **Tailwind CSS** - Estilos utility-first
-- **Google Fonts** - Tipografía
-
-## ♿ Accesibilidad
-
-- Foco de teclado visible en todos los elementos interactivos
-- Atributos ARIA apropiados
-- Respeta `prefers-reduced-motion` para usuarios sensibles al movimiento
-- Etiquetas semánticas HTML5
-- Contraste de colores adecuado
-
-## 📄 Estructura del Proyecto
+## 📄 Project Structure
 
 ```
 ├── src/
-│   ├── components/          # Componentes React
+│   ├── components/          # React components
 │   │   ├── Header.jsx
-│   │   ├── ServiceSelection.jsx
-│   │   ├── DateSelection.jsx
-│   │   ├── TimeSelection.jsx
-│   │   ├── CustomerNameInput.jsx
-│   │   ├── Summary.jsx
-│   │   └── WhatsAppButton.jsx
-│   ├── config/             # Configuración
-│   │   └── businessConfig.js
-│   ├── utils/              # Utilidades
-│   │   ├── dateUtils.js
-│   │   └── whatsappUtils.js
-│   ├── App.jsx             # Componente principal
-│   ├── main.jsx            # Punto de entrada
-│   └── index.css           # Estilos globales
+│   │   ├── ServiceSelection.jsx (Hero)
+│   │   ├── DateSelection.jsx (TrustBar)
+│   │   ├── TimeSelection.jsx (Services)
+│   │   ├── CustomerNameInput.jsx (WhyChooseUs)
+│   │   ├── Summary.jsx (Testimonials)
+│   │   ├── WhatsAppButton.jsx (ServiceArea)
+│   │   ├── FinalCTA.jsx
+│   │   └── Footer.jsx
+│   ├── App.jsx             # Main component
+│   ├── main.jsx            # Entry point
+│   └── index.css           # Global styles
 ├── index.html
 ├── package.json
 ├── tailwind.config.js
@@ -182,41 +122,41 @@ Las fuentes se cargan desde Google Fonts en `index.html`. Actualmente usa:
 └── README.md
 ```
 
-## 🤝 Contribuir
+## 🎯 Conversion-Focused Design
 
-Este es un MVP diseñado para ser fácil de personalizar. Si necesitas agregar funcionalidades:
+This site is designed to convert visitors into calls. Key conversion elements:
 
-- **Backend**: Considera usar Firebase, Supabase o un backend simple
-- **Base de datos**: Para persistencia de reservas
-- **Autenticación**: Para gestión de citas por parte del negocio
-- **Pagos**: Integración con pasarelas como Wompi o PayU
+1. **Phone number in header** - Always visible, prominent
+2. **Hero CTAs** - "Call Now" and "Get a Free Quote"
+3. **Trust signals** - Licensed, insured, reviews, experience
+4. **Multiple contact points** - Header, hero, final CTA section
+5. **Simple form** - Low friction quote request
+6. **Emergency service emphasis** - 24/7 availability highlighted
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto es de código abierto y está disponible para uso personal y comercial.
+This project is open source and available for personal and commercial use.
 
-## 💡 Tips
+## 💡 Customization Tips
 
-- **Número de WhatsApp**: Usa el formato sin + ni espacios (ej: 573001112233)
-- **Horarios**: En formato 24h (9 = 9:00 AM, 19 = 7:00 PM)
-- **Precios**: En pesos colombianos (COP)
-- **Duración**: En minutos por cada cita
+- **Phone number**: Update all instances of `(512) 555-0199` to your actual number
+- **Business name**: Replace "Summit Air & Heating" with your business name
+- **Service area**: Update neighborhoods in ServiceArea component
+- **Testimonials**: Replace with real customer reviews
+- **Services**: Modify services array in Services component
 
 ## 🐛 Troubleshooting
 
-### Vite no inicia
+### Vite won't start
 ```bash
-# Limpia node_modules y reinstala
+# Clean node_modules and reinstall
 rm -rf node_modules package-lock.json
 npm install
 ```
 
-### Tailwind no funciona
-Asegúrate de que `postcss.config.js` y `tailwind.config.js` estén en la raíz del proyecto.
-
-### Enlace de WhatsApp no funciona
-Verifica que el número esté en el formato correcto: código de país + número (sin + ni espacios).
+### Tailwind not working
+Ensure `postcss.config.js` and `tailwind.config.js` are in the project root.
 
 ---
 
-¡Hecho con ❤️ para pequeños negocios!
+Built with ❤️ for local service businesses

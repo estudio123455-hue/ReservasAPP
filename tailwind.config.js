@@ -10,9 +10,9 @@ export default {
         // Barber theme: dark coffee/charcoal with gold/brass accents
         primary: {
           50: '#faf7f2',
-          100: '#f0e9df',
-          200: '#e0d0bc',
-          300: '#c9a87c',
+          100: '#f5f0e6',
+          200: '#e8dfd0',
+          300: '#d4c4a8',
           400: '#b8945f',
           500: '#a67c4b',
           600: '#8b6339',
